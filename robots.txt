@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zuitzero.com/sitemap.xml
