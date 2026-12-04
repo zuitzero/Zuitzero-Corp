@@ -1,0 +1,7 @@
+{
+  "name": "zuitzero-corporate",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
